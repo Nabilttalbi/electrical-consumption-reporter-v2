@@ -12,29 +12,50 @@ interface FinanceReportProps {
 const cellMap: Record<string, string> = {
   DATE: 'G4',
   OPERATOR: 'H4',
+  // Refinery
   'MCC REF': 'F6',
   'EHT-1': 'F7',
   'EHT-2': 'F8',
-  'EHT-4': 'F9',
-  'EHT-5': 'F10',
-  'PDB 2': 'F11',
-  'MCC HYD': 'F14',
-  'EHT-HYD': 'F15',
-  'MAR-MCC 05 PANEL': 'F17',
-  'MCC-TF': 'F19',
-  'EHT-3': 'F20',
-  'MCC-ETP': 'F24',
-  'PDB 4': 'F26',
-  'Chaudière': 'F28',
-  'PDB 3': 'F29',
-  'PDB 5': 'F31',
-  'EHT PDB': 'F35',
-  'MLDB': 'F36',
-  'PDB 1': 'F37',
-  'Fire Water Pumps': 'F40',
-  'AGBT 1': 'F42',
-  'AGBT 2': 'F43',
-  'LYDEC Global': 'F44',
+  'GEA Panel Refinery': 'F9',
+  'Compressor K121': 'F10',
+  'PLC (Instumentation)': 'F11',
+  'PRP 2': 'F12',
+  'PDB 2': 'F13',
+  // Hydrogination
+  'MCC HYD': 'F15',
+  'EHT-HYD': 'F16',
+  // Shortenning & Margarin
+  'MAR-MCC 05 PANEL': 'F18',
+  'Compressor K112': 'F19',
+  // Tank Farm
+  'MCC-TF': 'F21',
+  'EHT-3': 'F22',
+  'EHT-4': 'F23',
+  'EHT-5': 'F24',
+  // ETP
+  'MCC-ETP': 'F26',
+  // Packing
+  'Pattyn': 'F28',
+  // Utilities boiler (Zone 4)
+  'Chaudière': 'F30',
+  'PDB 3': 'F31',
+  // Warehouse
+  'PDB 4': 'F33',
+  'PRP 1': 'F34',
+  // Administration
+  'PDB 5': 'F37',
+  'MUPSDB 01': 'F38',
+  'MLDB': 'F43',
+  'PDB 1': 'F44',
+  // Laboratory
+  'LRP 01': 'F46',
+  // Fire Water
+  'Fire Water Pumps': 'F48',
+  // AGBT
+  'AGBT 1': 'F50',
+  'AGBT 2': 'F51',
+  // MT Room
+  'LYDEC Global': 'F52',
 };
 
 const FinanceReport: React.FC<FinanceReportProps> = ({
@@ -70,7 +91,7 @@ const FinanceReport: React.FC<FinanceReportProps> = ({
     try {
       const replacements = buildReplacements();
       await generateFromTemplate(
-        '/Electrical Consumption.xlsx',
+        '/Electrical Consumption V2.xlsx',
         replacements,
         `electrical_report_${new Date().toISOString().slice(0, 10)}.xlsx`
       );
