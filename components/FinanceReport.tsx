@@ -48,7 +48,7 @@ const cellMap: Record<string, string> = {
   'MLDB': 'F43',
   'PDB 1': 'F44',
   // Laboratory
-  'LRP 01': 'F46',
+  'LRP 02': 'F46',
   // Fire Water
   'Fire Water Pumps': 'F48',
   // AGBT

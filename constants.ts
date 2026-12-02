@@ -37,7 +37,7 @@ export const TAG_MATRIX: Tag[] = [
   { id: 'MLDB', name: 'MLDB', area: 'Administration' },
   { id: 'PDB 1', name: 'PDB 1', area: 'Administration' },
   // Laboratory
-  { id: 'LRP 01', name: 'LRP 01', area: 'Laboratory' },
+  { id: 'LRP 02', name: 'LRP 02', area: 'Laboratory' },
   // Fire Water
   { id: 'Fire Water Pumps', name: 'Fire Water Pumps', area: 'Fire Water' },
   // AGBT
